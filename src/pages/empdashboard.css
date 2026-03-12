@@ -1,0 +1,77 @@
+.dashboard-container{
+
+padding:40px;
+
+background:#f6f7fb;
+
+min-height:100vh;
+
+}
+
+.dashboard-container h2{
+
+margin-bottom:30px;
+
+color:#1f1f1f;
+
+}
+
+.dashboard-grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:20px;
+
+}
+
+.card{
+
+background:white;
+
+padding:25px;
+
+border-radius:12px;
+
+box-shadow:0 4px 10px rgba(0,0,0,0.05);
+
+}
+
+.card h3{
+
+color:#1f1f1f;
+
+margin-bottom:10px;
+
+}
+
+.card p{
+
+color:#666;
+
+margin-bottom:15px;
+
+}
+
+.card button{
+
+background:#ff7a00;
+
+border:none;
+
+padding:10px 16px;
+
+border-radius:6px;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+.card button:hover{
+
+background:#e96d00;
+
+}
